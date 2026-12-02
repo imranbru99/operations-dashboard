@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\Desk\OpsPulseResource\Pages;
+
+use App\Filament\Desk\OpsPulseResource;
+use Filament\Resources\Pages\ListRecords as BasePage;
+
+class ListRecords extends BasePage
+{
+    protected static string $resource = OpsPulseResource::class;
+}
